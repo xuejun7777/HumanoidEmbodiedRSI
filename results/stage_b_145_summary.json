@@ -1,0 +1,415 @@
+{
+  "schema": "humanoid_embodied_rsi.public_stage_b_summary.v1",
+  "evaluation_date": "2026-12-21",
+  "protocol": {
+    "benchmarks": 10,
+    "total_episodes": 145,
+    "scored_episodes": 144,
+    "unscored_episodes": 1,
+    "seed": 0,
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "high",
+    "vla_enabled": false,
+    "outer_loop_rsi_enabled": false,
+    "cherry_picked_retries": 0,
+    "exclusions_note": "2 SIMPLE tasks (g1_inspire_wholebody_pick_n_place_mp, g1_inspire_wholebody_locomotion_mp) excluded due to missing upstream USD assets; HumanoidDojo evaluated on a 6-task representative subset."
+  },
+  "overall": {
+    "official_wins": 72,
+    "official_success_rate_full_145": 0.4966,
+    "official_success_rate_scored_144": 0.5,
+    "ultra_strict_static_post_release_wins": 68,
+    "ultra_strict_static_post_release_rate": 0.469,
+    "suspect_reward_hacks": 0,
+    "mean_subgoal_progress": 0.5509,
+    "falls": 1,
+    "fall_rate": 0.0069,
+    "mean_turns": 26.97,
+    "mean_active_time_s": 686.7,
+    "total_active_hours": 27.66
+  },
+  "tool_invocations": {
+    "run_program": 3756,
+    "finish": 67,
+    "act": 89
+  },
+  "failure_taxonomy_73_non_wins": {
+    "zero_prog_manipulation_or_strategy": 32,
+    "zero_prog_kinematics_planner_blocked": 12,
+    "budget_or_turn_exhausted_zero_prog": 10,
+    "partial_progress_0<prog<0.5": 6,
+    "late_stage_near_miss_prog>=0.5": 6,
+    "budget_or_turn_exhausted_mid_progress": 5,
+    "unscored:official_review": 1,
+    "fell_balance_loss": 1
+  },
+  "post_release_unstable_wins_disclosed": [
+    "locomanilab:IThorKitchenAppleIntoBox_scene13",
+    "locomanilab:IThorKitchenPickAppleAndTurnToTrash_scene13",
+    "robowild:dexmate_32_01",
+    "simple:g1_tabletop_grasp_mp"
+  ],
+  "by_benchmark": {
+    "behavior1k": {
+      "episodes": 9,
+      "official_wins": 2,
+      "official_success_rate": 0.2222,
+      "net_genuine_wins": 2,
+      "suspect_reward_hacks": 0,
+      "unscored": 0,
+      "mean_subgoal_progress": 0.4148,
+      "falls": 0,
+      "mean_turns": 47,
+      "mean_active_time_s": 1793.9,
+      "mean_prompt_cache_hit_rate": 0.5717,
+      "peak_prompt_tokens_max": 60018,
+      "post_release_wins_diag": {
+        "unknown": 2
+      }
+    },
+    "bigym2": {
+      "episodes": 20,
+      "official_wins": 7,
+      "official_success_rate": 0.35,
+      "net_genuine_wins": 7,
+      "suspect_reward_hacks": 0,
+      "unscored": 0,
+      "mean_subgoal_progress": 0.3511,
+      "falls": 0,
+      "mean_turns": 29,
+      "mean_active_time_s": 515.1,
+      "mean_prompt_cache_hit_rate": 0.5045,
+      "peak_prompt_tokens_max": 60753,
+      "post_release_wins_diag": {
+        "unknown": 3,
+        "stable": 4
+      }
+    },
+    "geniesim": {
+      "episodes": 10,
+      "official_wins": 8,
+      "official_success_rate": 0.8,
+      "net_genuine_wins": 8,
+      "suspect_reward_hacks": 0,
+      "unscored": 0,
+      "mean_subgoal_progress": 0.8,
+      "falls": 0,
+      "mean_turns": 20,
+      "mean_active_time_s": 620.2,
+      "mean_prompt_cache_hit_rate": 0.5138,
+      "peak_prompt_tokens_max": 49319,
+      "post_release_wins_diag": {
+        "unknown": 5,
+        "stable": 3
+      }
+    },
+    "humano": {
+      "episodes": 9,
+      "official_wins": 4,
+      "official_success_rate": 0.4444,
+      "net_genuine_wins": 4,
+      "suspect_reward_hacks": 0,
+      "unscored": 0,
+      "mean_subgoal_progress": 0.4444,
+      "falls": 0,
+      "mean_turns": 28.2,
+      "mean_active_time_s": 570.0,
+      "mean_prompt_cache_hit_rate": 0.6285,
+      "peak_prompt_tokens_max": 52284,
+      "post_release_wins_diag": {
+        "unknown": 4
+      }
+    },
+    "humanoidarena": {
+      "episodes": 7,
+      "official_wins": 6,
+      "official_success_rate": 0.8571,
+      "net_genuine_wins": 6,
+      "suspect_reward_hacks": 0,
+      "unscored": 0,
+      "mean_subgoal_progress": 0.8571,
+      "falls": 0,
+      "mean_turns": 20.3,
+      "mean_active_time_s": 396.9,
+      "mean_prompt_cache_hit_rate": 0.5985,
+      "peak_prompt_tokens_max": 56813,
+      "post_release_wins_diag": {
+        "unknown": 3,
+        "not_applicable": 3
+      }
+    },
+    "humanoiddojo": {
+      "episodes": 6,
+      "official_wins": 3,
+      "official_success_rate": 0.5,
+      "net_genuine_wins": 3,
+      "suspect_reward_hacks": 0,
+      "unscored": 1,
+      "mean_subgoal_progress": 0.5,
+      "falls": 1,
+      "mean_turns": 22.8,
+      "mean_active_time_s": 477.5,
+      "mean_prompt_cache_hit_rate": 0.6295,
+      "peak_prompt_tokens_max": 57032,
+      "post_release_wins_diag": {
+        "unknown": 2,
+        "not_applicable": 1
+      }
+    },
+    "locoman": {
+      "episodes": 36,
+      "official_wins": 17,
+      "official_success_rate": 0.4722,
+      "net_genuine_wins": 17,
+      "suspect_reward_hacks": 0,
+      "unscored": 0,
+      "mean_subgoal_progress": 0.4861,
+      "falls": 0,
+      "mean_turns": 24.4,
+      "mean_active_time_s": 393.2,
+      "mean_prompt_cache_hit_rate": 0.5546,
+      "peak_prompt_tokens_max": 59940,
+      "post_release_wins_diag": {
+        "unknown": 12,
+        "not_applicable": 5
+      }
+    },
+    "locomanilab": {
+      "episodes": 12,
+      "official_wins": 7,
+      "official_success_rate": 0.5833,
+      "net_genuine_wins": 7,
+      "suspect_reward_hacks": 0,
+      "unscored": 0,
+      "mean_subgoal_progress": 0.625,
+      "falls": 0,
+      "mean_turns": 24.7,
+      "mean_active_time_s": 438.1,
+      "mean_prompt_cache_hit_rate": 0.5992,
+      "peak_prompt_tokens_max": 51877,
+      "post_release_wins_diag": {
+        "unstable": 2,
+        "not_applicable": 2,
+        "unknown": 2,
+        "stable": 1
+      }
+    },
+    "robowild": {
+      "episodes": 14,
+      "official_wins": 2,
+      "official_success_rate": 0.1429,
+      "net_genuine_wins": 2,
+      "suspect_reward_hacks": 0,
+      "unscored": 0,
+      "mean_subgoal_progress": 0.509,
+      "falls": 0,
+      "mean_turns": 37.1,
+      "mean_active_time_s": 1782.4,
+      "mean_prompt_cache_hit_rate": 0.5461,
+      "peak_prompt_tokens_max": 60190,
+      "post_release_wins_diag": {
+        "unknown": 1,
+        "unstable": 1
+      }
+    },
+    "simple": {
+      "episodes": 22,
+      "official_wins": 16,
+      "official_success_rate": 0.7273,
+      "net_genuine_wins": 16,
+      "suspect_reward_hacks": 0,
+      "unscored": 0,
+      "mean_subgoal_progress": 0.7273,
+      "falls": 0,
+      "mean_turns": 21.9,
+      "mean_active_time_s": 535.7,
+      "mean_prompt_cache_hit_rate": 0.5397,
+      "peak_prompt_tokens_max": 60551,
+      "post_release_wins_diag": {
+        "unknown": 12,
+        "unstable": 1,
+        "not_applicable": 3
+      }
+    }
+  },
+  "by_embodiment": {
+    "bigym2_g1": {
+      "episodes": 20,
+      "official_wins": 7,
+      "official_success_rate": 0.35,
+      "mean_subgoal_progress": 0.3511,
+      "falls": 0,
+      "benchmarks": [
+        "bigym2"
+      ]
+    },
+    "g1": {
+      "episodes": 3,
+      "official_wins": 1,
+      "official_success_rate": 0.3333,
+      "mean_subgoal_progress": 0.3333,
+      "falls": 0,
+      "benchmarks": [
+        "simple"
+      ]
+    },
+    "g1_humanoiddojo_sonic": {
+      "episodes": 6,
+      "official_wins": 3,
+      "official_success_rate": 0.5,
+      "mean_subgoal_progress": 0.5,
+      "falls": 1,
+      "benchmarks": [
+        "humanoiddojo"
+      ]
+    },
+    "g1_inspire": {
+      "episodes": 1,
+      "official_wins": 1,
+      "official_success_rate": 1.0,
+      "mean_subgoal_progress": 1.0,
+      "falls": 0,
+      "benchmarks": [
+        "simple"
+      ]
+    },
+    "g1_locoman_sonic": {
+      "episodes": 36,
+      "official_wins": 17,
+      "official_success_rate": 0.4722,
+      "mean_subgoal_progress": 0.4861,
+      "falls": 0,
+      "benchmarks": [
+        "locoman"
+      ]
+    },
+    "g1_sonic": {
+      "episodes": 13,
+      "official_wins": 9,
+      "official_success_rate": 0.6923,
+      "mean_subgoal_progress": 0.6923,
+      "falls": 0,
+      "benchmarks": [
+        "simple"
+      ]
+    },
+    "g1_wholebody": {
+      "episodes": 5,
+      "official_wins": 5,
+      "official_success_rate": 1.0,
+      "mean_subgoal_progress": 1.0,
+      "falls": 0,
+      "benchmarks": [
+        "simple"
+      ]
+    },
+    "geniesim_g2": {
+      "episodes": 10,
+      "official_wins": 8,
+      "official_success_rate": 0.8,
+      "mean_subgoal_progress": 0.8,
+      "falls": 0,
+      "benchmarks": [
+        "geniesim"
+      ]
+    },
+    "humano_g1": {
+      "episodes": 9,
+      "official_wins": 4,
+      "official_success_rate": 0.4444,
+      "mean_subgoal_progress": 0.4444,
+      "falls": 0,
+      "benchmarks": [
+        "humano"
+      ]
+    },
+    "humanoidarena_g1": {
+      "episodes": 7,
+      "official_wins": 6,
+      "official_success_rate": 0.8571,
+      "mean_subgoal_progress": 0.8571,
+      "falls": 0,
+      "benchmarks": [
+        "humanoidarena"
+      ]
+    },
+    "locomanilab_g1": {
+      "episodes": 12,
+      "official_wins": 7,
+      "official_success_rate": 0.5833,
+      "mean_subgoal_progress": 0.625,
+      "falls": 0,
+      "benchmarks": [
+        "locomanilab"
+      ]
+    },
+    "r1pro": {
+      "episodes": 9,
+      "official_wins": 2,
+      "official_success_rate": 0.2222,
+      "mean_subgoal_progress": 0.4148,
+      "falls": 0,
+      "benchmarks": [
+        "behavior1k"
+      ]
+    },
+    "robowild_dexmate": {
+      "episodes": 7,
+      "official_wins": 2,
+      "official_success_rate": 0.2857,
+      "mean_subgoal_progress": 0.6907,
+      "falls": 0,
+      "benchmarks": [
+        "robowild"
+      ]
+    },
+    "robowild_g1_dex3": {
+      "episodes": 7,
+      "official_wins": 0,
+      "official_success_rate": 0.0,
+      "mean_subgoal_progress": 0.3274,
+      "falls": 0,
+      "benchmarks": [
+        "robowild"
+      ]
+    }
+  },
+  "locoman_by_category": {
+    "Bimanual-Coordination": {
+      "episodes": 6,
+      "official_wins": 0,
+      "official_success_rate": 0.0,
+      "mean_subgoal_progress": 0.0
+    },
+    "Long-Horizon-Execution": {
+      "episodes": 6,
+      "official_wins": 0,
+      "official_success_rate": 0.0,
+      "mean_subgoal_progress": 0.0833
+    },
+    "Lower-Body-Control": {
+      "episodes": 6,
+      "official_wins": 5,
+      "official_success_rate": 0.8333,
+      "mean_subgoal_progress": 0.8333
+    },
+    "Postural-Adaptation": {
+      "episodes": 6,
+      "official_wins": 4,
+      "official_success_rate": 0.6667,
+      "mean_subgoal_progress": 0.6667
+    },
+    "Upper-Body-Manipulation": {
+      "episodes": 6,
+      "official_wins": 6,
+      "official_success_rate": 1.0,
+      "mean_subgoal_progress": 1.0
+    },
+    "Whole-Body-Coordination": {
+      "episodes": 6,
+      "official_wins": 2,
+      "official_success_rate": 0.3333,
+      "mean_subgoal_progress": 0.3333
+    }
+  }
+}
